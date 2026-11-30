@@ -1,13 +1,13 @@
---2026-11-30 10:14:02--  https://ubuntu101.co.za/ngxubbb/bad-ips.list
+--2026-11-30 22:06:15--  https://ubuntu101.co.za/ngxubbb/bad-ips.list
 Resolving ubuntu101.co.za (ubuntu101.co.za)... 88.198.70.51, 2a01:4f8:140:5021::3
 Connecting to ubuntu101.co.za (ubuntu101.co.za)|88.198.70.51|:443... connected.
 HTTP request sent, awaiting response... 200 OK
-Length: 142036 (139K) [application/octet-stream]
+Length: 142584 (139K) [application/octet-stream]
 Saving to: ‘./_generator_lists/bad-ip-addresses.list’
 
-     0K .......... .......... .......... .......... .......... 36%  206K 0s
-    50K .......... .......... .......... .......... .......... 72%  452K 0s
-   100K .......... .......... .......... ........             100% 3.56M=0.4s
+     0K .......... .......... .......... .......... .......... 35%  197K 0s
+    50K .......... .......... .......... .......... .......... 71%  442K 0s
+   100K .......... .......... .......... .........            100% 2.78M=0.4s
 
-2026-11-30 10:14:04 (381 KB/s) - ‘./_generator_lists/bad-ip-addresses.list’ saved [142036/142036]
+2026-11-30 22:06:17 (366 KB/s) - ‘./_generator_lists/bad-ip-addresses.list’ saved [142584/142584]
 
