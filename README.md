@@ -325,10 +325,12 @@ If you would rather send e-mail via <a href="https://www.mailgun.com/">mailgun</
 
 That's it, the blocker will automatically keep itself up to date and also reload Nginx once it has downloaded the latest version of the globalblacklist.conf file.
 
+The updater replaces `globalblacklist.conf` only when a newer version is available. It also runs `install-ngxblocker` to download missing or empty include files, updates the configured `bots.d` paths in `globalblacklist.conf`, and reloads Nginx after a successful blacklist download. Existing non-empty include files are not replaced.
+
 ************************************************
 <img src="https://github.com/mitchellkrogza/nginx-ultimate-bad-bot-blocker/blob/master/.assets/step-9.png"/>
 
-You can now customize any of the following files below to suit your environment or requirements. These include files never get modified during an update using the auto update script above so whatever customizations you do here will never be overwritten during an update.
+You can now customize any of the following files below to suit your environment or requirements. These existing non-empty include files are not replaced by the auto update script, so customizations you make here are preserved. If one of these files is missing or empty, `install-ngxblocker` can download a fresh copy.
 
 ```text
 /etc/nginx/bots.d/whitelist-ips.conf

@@ -57,6 +57,11 @@ usage() {
         cat <<EOF
 $script: UPDATE Nginx Bad Bot Blocker blacklist in: [ $CONF_DIR ]
 
+Check for a newer globalblacklist.conf and download it when available.
+Also install missing or empty include files, update configured bots.d paths,
+and reload nginx after a successful blacklist download. Existing non-empty
+include files are left unchanged.
+
 Usage: $script [OPTIONS]
         [ -c ] : NGINX conf directory          (default: $CONF_DIR)
         [ -b ] : NGINX bots directory          (default: $BOTS_DIR)
