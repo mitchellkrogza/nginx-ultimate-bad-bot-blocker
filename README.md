@@ -407,7 +407,7 @@ This is by design. The CDN is doing its work, meaning, the first response from y
 
 Cloudflare cache's that response and hence the second time you test you will get served a `520 Origin Error` origin error message.
 
-While testing the blocker, disable the CDN / cacheing system and once you are happy with your tests, re-enable the CDN/Cache on your live environment as you do want the bots to get that response from Cloudflare. 
+While testing the blocker, disable the CDN / caching system and once you are happy with your tests, re-enable the CDN/Cache on your live environment as you do want the bots to get that response from Cloudflare. 
 
 Most other CDN systems will probably show the same behavior so always disable a CDN during testing to rule out anything that will interfere with your testing. Always make sure to re-enable the CDN when done testing !!
 
@@ -525,7 +525,7 @@ The file is tiny in size. At the time of this writing and the first public commi
 
 Unlike many other bad bot blockers out there for Nginx and Apache where people simply copy and paste lists from others, this list has been built from the ground up and tested thoroughly and I mean thoroughly for now over 10 months. It comes from actual server logs that are monitored daily and there are at least 3-10 new additions to this file almost daily.
 
-It has also been throughly tested for false positives using months of constant and regular testing and monitoring of log files. 
+It has also been thoroughly tested for false positives using months of constant and regular testing and monitoring of log files. 
 
 All web sites listed in the bad referers are checked one by one before they are even added. Simply copying  anything that look suspicious in your log file and adding it to a blocker like this without actually seeing  what it is first .... well it's foolish to say the least.
 
@@ -551,7 +551,7 @@ For bot's or spiders that you still want to allow but want to limit their visita
 ************************************************
 ### ISSUES:
 
-[![Log an Issue](https://img.shields.io/badge/LOG%20-%20an%20issue%20%F0%9F%9A%A6-blue.svg)](https://github.com/mitchellkrogza/nginx-ultimate-bad-bot-blocker/issues) regarding incorrect listings or any other problems on the issues system and they will be investigated and removed if necessary. I responde very quickly to user problems and have helped countless users for days on end to get their bot blocker working. You could say I am mad (disputable) but I love helping people and do not ignore issues or people with problems getting this to work.
+[![Log an Issue](https://img.shields.io/badge/LOG%20-%20an%20issue%20%F0%9F%9A%A6-blue.svg)](https://github.com/mitchellkrogza/nginx-ultimate-bad-bot-blocker/issues) regarding incorrect listings or any other problems on the issues system and they will be investigated and removed if necessary. I respond very quickly to user problems and have helped countless users for days on end to get their bot blocker working. You could say I am mad (disputable) but I love helping people and do not ignore issues or people with problems getting this to work.
 
 ************************************************
 ## FEATURES OF THE NGINX BAD BOT BLOCKER:
@@ -562,7 +562,7 @@ For bot's or spiders that you still want to allow but want to limit their visita
 - Blocking of clickjacking Sites linked to Adware, Malware and Ransomware
 - Blocking of Porn and Gambling Web Sites who use Lucrative Ways to Earn Money through Serving Ads by hopping off your domain names and web sites.
 - Blocking of Bad Domains and IP's that you cannot even see in your Nginx Logs. Thanks to the Content Security Policy (CSP) on all my SSL sites I can see things trying to pull resources off my sites before they even get to Nginx and get blocked by the CSP.
-- Anti DDOS Filter and Rate Limiting of Agressive Bots
+- Anti DDOS Filter and Rate Limiting of Aggressive Bots
 - Alphabetically ordered for easier maintenance (Pull Requests Welcomed)
 - Commented sections of certain important bots to be sure of before blocking
 - Includes the IP range of Cyveillance who are known to ignore robots.txt rules
