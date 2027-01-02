@@ -149,14 +149,15 @@ update_paths() {
 	# updates hard coded bots.d path in globalblacklist.conf
 	local blacklist=$1 include_paths= dir= x=
 
-	if ! grep "$BOTS_DIR" $blacklist 1>/dev/null; then
+	if ! grep "[[:space:]]$BOTS_DIR/[^/]*\.conf" $blacklist 1>/dev/null; then
 		if [ -d $BOTS_DIR ]; then
 			printf "${BOLDGREEN}Updating bots.d path${RESET}: ${BOLDWHITE}$BOTS_DIR => $blacklist${RESET}\n"
 			include_paths=$(grep -E "include /.*.conf;$" $blacklist | awk '{print $2}' | tr -d ';')
 
 			for x in $include_paths; do
 				dir=$(dirname $x)
-				${SED_CMD} -i "s|$dir|$BOTS_DIR|" $blacklist
+				# match the whole path: $BOTS_DIR can contain the old $dir
+				${SED_CMD} -i "s|\([[:space:]]\)$dir//*\([^/]*\.conf\)|\1$BOTS_DIR/\2|" $blacklist
 			done
 		else
 			printf "${BOLDRED}ERROR${RESET}: '$BOTS_DIR' does not exist => ${BOLDWHITE}running $INSTALLER${RESET}.\n"
